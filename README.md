@@ -4,7 +4,7 @@
   <sub>Romans 8:35</sub>
 </p>
 
-<img width="100%" alt="Daidō Moriyama" src="https://www.moriyamadaido.com/photogallery/20180908182403.jpg" />
+<img width="100%" alt="As Rosas de Heliogabalo (1888), Lawrence Alma-Tadema" src="assets/alma-tadema-banner.jpg" />
 
 # guicybercode
 
